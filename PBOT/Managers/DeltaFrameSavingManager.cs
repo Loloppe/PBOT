@@ -49,7 +49,7 @@ internal class DeltaFrameSavingManager : IInitializable, IDisposable
         // Pull necessary info to generate the contract and metadata
         var mode = beatmap.characteristic.SerializedName();
         var level = beatmap.levelId.Replace("custom_level_", string.Empty);
-        var score = results.multipliedScore;
+        var score = results.score.multiplied;
         var diff = beatmap.difficulty;
 
         Task.Run(async () =>
